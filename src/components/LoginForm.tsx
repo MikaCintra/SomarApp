@@ -4,6 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Mail, Lock, Eye, EyeOff } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+import { Link, useNavigate } from "react-router-dom";
 
 export const LoginForm = () => {
   const [showPassword, setShowPassword] = useState(false);
@@ -23,6 +24,9 @@ export const LoginForm = () => {
       });
     }, 1500);
   };
+
+
+
 
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
@@ -84,9 +88,12 @@ export const LoginForm = () => {
         type="submit" 
         className="w-full h-12 bg-gradient-primary hover:shadow-medium transition-all duration-300 hover:scale-[1.02]"
         disabled={isLoading}
+        // onClick={() => navigator('/InstituicoesPage.tsx')}
       >
         {isLoading ? "Entrando..." : "Entrar na plataforma"}
       </Button>
+
+      <Link to="/InstituicoesPage"><button>Teste</button></Link>
 
       <div className="relative">
         <div className="absolute inset-0 flex items-center">
@@ -105,6 +112,9 @@ export const LoginForm = () => {
         <Mail className="mr-2 h-4 w-4" />
         Google
       </Button>
+
+      
+
     </form>
   );
 };

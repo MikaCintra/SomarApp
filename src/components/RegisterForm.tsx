@@ -37,6 +37,7 @@ export const RegisterForm = () => {
   // Tela de seleção do tipo de usuário
   if (!userType) {
     return (
+      
       <div className="space-y-6">
         <div className="text-center mb-6">
           <h3 className="text-lg font-semibold mb-2">Como você quer participar?</h3>
